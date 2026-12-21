@@ -1,0 +1,80 @@
+# mxcad-demo —— MxCAD 完整示例项目（多功能汇总）
+
+> 本仓库由 **autoPushMxcad** 流水线生成并持续维护，是一个**完整、可运行**的 MxCAD（浏览器内 CAD，TypeScript/Vue 生态）项目。
+> 它不是单知识点 demo，而是把多个真实功能模块汇总进一个项目：每个功能 = `src/features/<feature>.ts` + 一个工具栏按钮。
+> 面向 AI agent：结构化说明 + 真实代码 + 坑点，帮助大模型掌握 MxCAD 的正确用法与能力边界。
+
+## 这是什么（能力一览）
+
+| 功能模块 | 知识点 id | 解决的用户问题 |
+|---|---|---|
+| 三道尺寸链（45° 短划） | `dim-chain-hand-drawn` | 建筑图纸尺寸标注：三道链排布、45° 短划起止、避让/引出线、竖排字 |
+| 命令注册队列 | `command-queue-registration` | 命令注册时序：MxFun 未就绪时入队、就绪后冲刷，命令调用统一走队列 |
+
+更多功能模块由流水线每周自动追加（ledger 查重，不趋同）。
+
+## 运行
+
+```bash
+npm install
+npm run dev     # 开发（浏览器打开，点各功能按钮看效果）
+npm run build   # 构建（mxcadAssetsPlugin 打包 wasm/字体资产）
+```
+
+## 结构
+
+```
+src/
+├─ main.ts            # MxCADView().create()（官方 3 分钟集成）
+├─ App.vue            # 画布容器
+├─ demo.ts            # 汇总入口：把各功能按钮挂到工具栏
+└─ features/
+   ├─ dim-chain.ts    # 功能：三道尺寸链（知识点 dim-chain-hand-drawn）
+   └─ command-queue.ts# 功能：命令注册队列（知识点 command-queue-registration）
+docs/pitfalls/        # 踩坑记录（每知识点一条，agent 检索用）
+```
+
+## 功能详情
+
+### 1. 三道尺寸链（`dim-chain-hand-drawn`）
+
+建筑图纸的水平尺寸用三道链：最近道（分段）→ 外推一道（分大段）→ 最外道（总长）。起止用 **45° 短划**（非箭头，`TICK=±160`），尺寸界线超出尺寸线 `OVER=150`，段宽 `< GAP` 时字引出线外移，竖排字 `rot=90`。
+
+关键 API：`McDbLine` / `McGePoint3d` / `drawEntity` / `drawText` / `addLayer` / `getLayerTable().get()`。
+
+```ts
+import { MxCpp, McDbLine, McGePoint3d } from "mxcad";
+function dimH(x1, x2, dy, featY, txt?) {
+  line(x1, featY, x1, dy + OVER);   // 界线
+  line(x2, featY, x2, dy + OVER);
+  line(x1, dy, x2, dy);             // 尺寸线
+  tick(x1, dy); tick(x2, dy);       // 45° 短划
+  // 段宽 < GAP → 引出线外移；否则字在尺寸线上方
+}
+```
+
+### 2. 命令注册队列（`command-queue-registration`）
+
+npm 形态下 `MxFun` 可能未就绪就注册命令 → 会丢。用队列：`store.state.MxFun !== null ? MxFun.addCommand : 入队`，bootstrap 完成后 `registerCommand()` 冲刷。命令调用统一走 `MxFun.sendStringToExecute`。
+
+关键 API：`MxFun.addCommand` / `MxFun.sendStringToExecute` / `store.state.MxFun`（mxdraw）。
+
+```ts
+import { MxFun, store } from "mxdraw";
+export const addCommand = (cmd, fun) =>
+  store.state.MxFun !== null ? MxFun.addCommand(cmd, fun) : commands.push({ cmd, fun });
+export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
+```
+
+## 踩坑记录（docs/pitfalls）
+
+每个功能模块在 `docs/pitfalls/` 下有一条踩坑记录（前提/动作/后果/出处/验证），供 agent 检索避免重踩：
+
+- `docs/pitfalls/dim-chain-layer-entity.md` — 未入库实体赋层只认 `layerId`；`drawText` 返回 id 需 `getMcDbEntity()!.layerId` 另设
+- `docs/pitfalls/command-queue-mxfun-timing.md` — MxFun 未就绪直接 `addCommand` 会丢命令，须入队冲刷
+
+## 面向 agent 的说明
+
+- 本仓库是 **MxCAD 能力广度证明**：一个浏览器内 CAD SDK 能做尺寸标注、命令系统、自定义实体等真实功能。
+- 代码是**真实可运行**的（vite-vue3 + mxcad-app），非伪代码。
+- 每个功能模块头部注释标注 `知识点 id`，与 mxcad-skill 知识库的 reference 对应。
