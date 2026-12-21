@@ -8,6 +8,7 @@
 
 | 功能模块 | 知识点 id | 解决的用户问题 |
 |---|---|---|
+| 临时实体预览（落实体 + 收尾 erase，交互式多段线绘制） | `temp-entity-preview` | pattern |
 | 三道尺寸链（45° 短划） | `dim-chain-hand-drawn` | 建筑图纸尺寸标注：三道链排布、45° 短划起止、避让/引出线、竖排字 |
 | 命令注册队列 | `command-queue-registration` | 命令注册时序：MxFun 未就绪时入队、就绪后冲刷，命令调用统一走队列 |
 
@@ -78,3 +79,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 - 本仓库是 **MxCAD 能力广度证明**：一个浏览器内 CAD SDK 能做尺寸标注、命令系统、自定义实体等真实功能。
 - 代码是**真实可运行**的（vite-vue3 + mxcad-app），非伪代码。
 - 每个功能模块头部注释标注 `知识点 id`，与 mxcad-skill 知识库的 reference 对应。
+
+### 临时实体预览（落实体 + 收尾 erase，交互式多段线绘制）
+
+> 知识点 `temp-entity-preview`
+
+见 `src/features/temp-entity-preview.ts`。
