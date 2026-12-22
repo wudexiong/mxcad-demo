@@ -135,3 +135,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `measure-area-hatch-getarea-zero`
 
 见 `src/features/measure-area-hatch-getarea-zero.ts`。
+
+### 矩形阵列：锚点由偏移符号决定（正→min，负→max），旋转绕锚点不是原点
+
+> 知识点 `array-offset-direction-matrix`
+
+见 `src/features/array-offset-direction-matrix.ts`。

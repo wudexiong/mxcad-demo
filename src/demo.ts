@@ -2,6 +2,7 @@
 // 每个功能模块（src/features/<feature>.ts）导出一个 setup<Feature>(toolbar)，在此统一接线。
 // 知识清单（含知识点 id，供 agent 检索）见 README 与各 feature 文件头注释。
 import { setupWorlddrawPreviewUserdraw } from "./features/worlddraw-preview-userdraw";
+import { setupArrayOffsetDirectionMatrix } from "./features/array-offset-direction-matrix";
 import { setupMeasureAreaHatchGetareaZero } from "./features/measure-area-hatch-getarea-zero";
 import { setupLayerTableSyncStatus } from "./features/layer-table-sync-status";
 import { setupRevcloudBulgeSubsection } from "./features/revcloud-bulge-subsection";
@@ -13,6 +14,7 @@ import { setupDonutPolylineTwoArcs } from "./features/donut-polyline-two-arcs";
 
 export function setupDemo(view: any) {
   const toolbar = document.getElementById("toolbar");
+  setupArrayOffsetDirectionMatrix(toolbar);
   setupMeasureAreaHatchGetareaZero(toolbar);
   setupLayerTableSyncStatus(toolbar);
   setupRevcloudBulgeSubsection(toolbar);
@@ -27,7 +29,7 @@ export function setupDemo(view: any) {
 
   // —— E2E 自省：暴露已接线功能清单，供端到端测试断言 ——
   // 每个 setup 恰好追加一个按钮，按接线顺序打 data-feature（feature 文件名 = 稳定标识）。
-  const features = ["measure-area-hatch-getarea-zero","layer-table-sync-status","revcloud-bulge-subsection","worlddraw-preview-userdraw","raf-chunked-draw","temp-entity-preview","dim-chain","command-queue","donut-polyline-two-arcs"];
+  const features = ["array-offset-direction-matrix","measure-area-hatch-getarea-zero","layer-table-sync-status","revcloud-bulge-subsection","worlddraw-preview-userdraw","raf-chunked-draw","temp-entity-preview","dim-chain","command-queue","donut-polyline-two-arcs"];
   (window as any).__MXCADE2E__ = { features };
   Array.from(toolbar.querySelectorAll("button")).forEach((b, i) => {
     if (features[i]) (b as HTMLElement).dataset.feature = features[i];
