@@ -123,3 +123,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `revcloud-bulge-subsection`
 
 见 `src/features/revcloud-bulge-subsection.ts`。
+
+### 图层表同步与刷新：updateLayerDisplayStatus 必须先于 updateDisplay
+
+> 知识点 `layer-table-sync-status`
+
+见 `src/features/layer-table-sync-status.ts`。
