@@ -177,3 +177,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `text-mtext-entity-construct`
 
 见 `src/features/text-mtext-entity-construct.ts`。
+
+### 系统变量读写：getSysVarLong/Double/Point + setSysVarLong/Double/Point2d + 屏幕相对值换算（viewCoordLong2Cad）
+
+> 知识点 `drafting-settings-sysvar-units`
+
+见 `src/features/drafting-settings-sysvar-units.ts`。
