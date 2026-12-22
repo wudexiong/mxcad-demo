@@ -267,3 +267,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `entity-info-query`
 
 见 `src/features/entity-info-query.ts`。
+
+### 铅笔手绘：McDbPolyline + interval 采样 addVertexAt + setUserDraw 预览 + viewCoordLong2Cad 阈值
+
+> 知识点 `pencil-freehand-polyline`
+
+见 `src/features/pencil-freehand-polyline.ts`。
