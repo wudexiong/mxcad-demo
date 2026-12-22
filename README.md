@@ -165,3 +165,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `insert-block-dynamic-scale-attributes`
 
 见 `src/features/insert-block-dynamic-scale-attributes.ts`。
+
+### LENGTHEN 加长：直线端点沿方向延长（start.sub(end).normalize().mult(dist)）+ 圆弧改起点/终点角（getPointAtDist + isClockwise）
+
+> 知识点 `lengthen-line-arc-extend`
+
+见 `src/features/lengthen-line-arc-extend.ts`。
