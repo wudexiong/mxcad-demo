@@ -393,3 +393,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `curve-tangent-direction`
 
 见 `src/features/curve-tangent-direction.ts`。
+
+### 当前选择集高亮：addCurrentSelect(ids, isDisplayGrid) 加选 + clearMxCurrentSelect 清空
+
+> 知识点 `current-select-highlight`
+
+见 `src/features/current-select-highlight.ts`。
