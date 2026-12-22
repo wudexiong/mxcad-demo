@@ -141,3 +141,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `array-offset-direction-matrix`
 
 见 `src/features/array-offset-direction-matrix.ts`。
+
+### STRETCH 拉伸：仅右→左交叉窗按移动方向，左→右取反；只移窗内夹点（线中点/圆心不动）
+
+> 知识点 `stretch-grip-selection-direction`
+
+见 `src/features/stretch-grip-selection-direction.ts`。
