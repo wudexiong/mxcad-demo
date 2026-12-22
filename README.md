@@ -261,3 +261,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `view-background-color`
 
 见 `src/features/view-background-color.ts`。
+
+### 实体信息查询：userSelect 选对象 → getMcDbEntity → instanceof 类型分发 → 读 layer/句柄/长度/面积
+
+> 知识点 `entity-info-query`
+
+见 `src/features/entity-info-query.ts`。
