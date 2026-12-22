@@ -159,3 +159,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `mline-draw-preview`
 
 见 `src/features/mline-draw-preview.ts`。
+
+### INSERT 块插入：scaleFactors 非均匀动态比例（≠setScale 均匀）+ 旋转绕插入点（弧度）+ explode 分解
+
+> 知识点 `insert-block-dynamic-scale-attributes`
+
+见 `src/features/insert-block-dynamic-scale-attributes.ts`。
