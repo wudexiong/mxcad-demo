@@ -303,3 +303,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `selection-set-allselect-batch`
 
 见 `src/features/selection-set-allselect-batch.ts`。
+
+### 多段线顶点遍历：numVerts() + getPointAt(i)（顶点坐标，返回 {val,ret}）+ getBulgeAt(i)（顶点鼓度）
+
+> 知识点 `polyline-vertex-access`
+
+见 `src/features/polyline-vertex-access.ts`。
