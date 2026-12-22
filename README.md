@@ -465,3 +465,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `polyline-closure-area-perimeter`
 
 见 `src/features/polyline-closure-area-perimeter.ts`。
+
+### 图块引用：McDbBlockReference scaleFactors/setScale + blockName + blockTransform（插入/缩放）
+
+> 知识点 `blockref-scale-transform`
+
+见 `src/features/blockref-scale-transform.ts`。
