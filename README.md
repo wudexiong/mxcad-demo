@@ -441,3 +441,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `geom-vector-math`
 
 见 `src/features/geom-vector-math.ts`。
+
+### 字符串输入：MxCADUiPrString + go() 返回 string|null（标注文字覆盖/样式名）+ setKeyWords 清关键字 + value() 读值
+
+> 知识点 `string-prompt-mxcaduiprstring`
+
+见 `src/features/string-prompt-mxcaduiprstring.ts`。
