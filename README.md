@@ -309,3 +309,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `polyline-vertex-access`
 
 见 `src/features/polyline-vertex-access.ts`。
+
+### 点选实体：MxCADUtility.findEntAtPoint(x, y, z, 搜索范围?, 过滤?) → McObjectId（拾取点处实体）
+
+> 知识点 `findentatpoint-pick-entity`
+
+见 `src/features/findentatpoint-pick-entity.ts`。
