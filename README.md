@@ -117,3 +117,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `donut-polyline-two-arcs`
 
 见 `src/features/donut-polyline-two-arcs.ts`。
+
+### REVCLOUD 云线：弧线段多段线（bulge=-0.45）+ 按弧长细分——不是折线边
+
+> 知识点 `revcloud-bulge-subsection`
+
+见 `src/features/revcloud-bulge-subsection.ts`。
