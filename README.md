@@ -345,3 +345,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `int-prompt-mxcaduiprint`
 
 见 `src/features/int-prompt-mxcaduiprint.ts`。
+
+### 实体选择：MxCADUiPrEntity + setFilter(AddMcDbEntityTypes) + go() 返回 McObjectId
+
+> 知识点 `entity-prompt-mxcaduiprentity`
+
+见 `src/features/entity-prompt-mxcaduiprentity.ts`。
