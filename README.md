@@ -459,3 +459,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `matrix-transform-ops`
 
 见 `src/features/matrix-transform-ops.ts`。
+
+### 闭合多段线：McDbPolyline.isClosed + getArea()/getLength()（闭合才有面积/周长）
+
+> 知识点 `polyline-closure-area-perimeter`
+
+见 `src/features/polyline-closure-area-perimeter.ts`。
