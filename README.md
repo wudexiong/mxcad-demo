@@ -201,3 +201,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `aligned-dimension-drawdim`
 
 见 `src/features/aligned-dimension-drawdim.ts`。
+
+### 旋转标注：drawDimRotated（第 7 参数=尺寸线角度）+ textPosition 后必须 useSetTextPosition() 应用 + trueColor 真彩 + H/V 约束
+
+> 知识点 `rotated-dimension-drawrotated`
+
+见 `src/features/rotated-dimension-drawrotated.ts`。

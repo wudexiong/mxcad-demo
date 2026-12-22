@@ -2,6 +2,7 @@
 // 每个功能模块（src/features/<feature>.ts）导出一个 setup<Feature>(toolbar)，在此统一接线。
 // 知识清单（含知识点 id，供 agent 检索）见 README 与各 feature 文件头注释。
 import { setupWorlddrawPreviewUserdraw } from "./features/worlddraw-preview-userdraw";
+import { setupRotatedDimensionDrawrotated } from "./features/rotated-dimension-drawrotated";
 import { setupAlignedDimensionDrawdim } from "./features/aligned-dimension-drawdim";
 import { setupPatPatternParse } from "./features/pat-pattern-parse";
 import { setupPatternFillBuilderhatchPoint } from "./features/pattern-fill-builderhatch-point";
@@ -24,6 +25,7 @@ import { setupDonutPolylineTwoArcs } from "./features/donut-polyline-two-arcs";
 
 export function setupDemo(view: any) {
   const toolbar = document.getElementById("toolbar");
+  setupRotatedDimensionDrawrotated(toolbar);
   setupAlignedDimensionDrawdim(toolbar);
   setupPatPatternParse(toolbar);
   setupPatternFillBuilderhatchPoint(toolbar);
@@ -49,7 +51,7 @@ export function setupDemo(view: any) {
 
   // —— E2E 自省：暴露已接线功能清单，供端到端测试断言 ——
   // 每个 setup 恰好追加一个按钮，按接线顺序打 data-feature（feature 文件名 = 稳定标识）。
-  const features = ["aligned-dimension-drawdim","pat-pattern-parse","pattern-fill-builderhatch-point","drafting-settings-sysvar-units","text-mtext-entity-construct","lengthen-line-arc-extend","insert-block-dynamic-scale-attributes","mline-draw-preview","blockedit-session-no-commit","stretch-grip-selection-direction","array-offset-direction-matrix","measure-area-hatch-getarea-zero","layer-table-sync-status","revcloud-bulge-subsection","worlddraw-preview-userdraw","raf-chunked-draw","temp-entity-preview","dim-chain","command-queue","donut-polyline-two-arcs"];
+  const features = ["rotated-dimension-drawrotated","aligned-dimension-drawdim","pat-pattern-parse","pattern-fill-builderhatch-point","drafting-settings-sysvar-units","text-mtext-entity-construct","lengthen-line-arc-extend","insert-block-dynamic-scale-attributes","mline-draw-preview","blockedit-session-no-commit","stretch-grip-selection-direction","array-offset-direction-matrix","measure-area-hatch-getarea-zero","layer-table-sync-status","revcloud-bulge-subsection","worlddraw-preview-userdraw","raf-chunked-draw","temp-entity-preview","dim-chain","command-queue","donut-polyline-two-arcs"];
   (window as any).__MXCADE2E__ = { features };
   Array.from(toolbar.querySelectorAll("button")).forEach((b, i) => {
     if (features[i]) (b as HTMLElement).dataset.feature = features[i];
