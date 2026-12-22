@@ -387,3 +387,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `hatch-loop-extract`
 
 见 `src/features/hatch-loop-extract.ts`。
+
+### 曲线切线方向：getFirstDeriv(pt) 取切向量（直线/圆弧端点切线，测沿曲线）
+
+> 知识点 `curve-tangent-direction`
+
+见 `src/features/curve-tangent-direction.ts`。
