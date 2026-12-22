@@ -429,3 +429,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `block-record-create-define`
 
 见 `src/features/block-record-create-define.ts`。
+
+### 实体变换族：move 平移 + rotate 旋转(弧度) + mirror 镜像 + scaleEntity 缩放 + transformBy 仿射矩阵
+
+> 知识点 `entity-transform-family`
+
+见 `src/features/entity-transform-family.ts`。
