@@ -447,3 +447,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `string-prompt-mxcaduiprstring`
 
 见 `src/features/string-prompt-mxcaduiprstring.ts`。
+
+### 图层/线型表访问：getLayerTable().get/add + getLinetypeTable().get → linetypeObjectId
+
+> 知识点 `layer-linetype-table-access`
+
+见 `src/features/layer-linetype-table-access.ts`。
