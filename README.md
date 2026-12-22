@@ -417,3 +417,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `current-select-get`
 
 见 `src/features/current-select-get.ts`。
+
+### 角度测量：两直线 IntersectWith(kExtendBoth) 交点 + MxDb2LineAngularDimension 显示（平行 isEmpty 判）
+
+> 知识点 `measuring-angle-intersect`
+
+见 `src/features/measuring-angle-intersect.ts`。
