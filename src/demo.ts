@@ -1,25 +1,27 @@
 // src/demo.ts — 汇总仓库入口：把所有功能模块的按钮挂到工具栏
 // 每个功能模块（src/features/<feature>.ts）导出一个 setup<Feature>(toolbar)，在此统一接线。
 // 知识清单（含知识点 id，供 agent 检索）见 README 与各 feature 文件头注释。
-import { setupDimChain } from "./features/dim-chain";
 import { setupWorlddrawPreviewUserdraw } from "./features/worlddraw-preview-userdraw";
 import { setupRafChunkedDraw } from "./features/raf-chunked-draw";
 import { setupTempEntityPreview } from "./features/temp-entity-preview";
+import { setupDimChain } from "./features/dim-chain";
 import { setupCommandQueue } from "./features/command-queue";
+import { setupDonutPolylineTwoArcs } from "./features/donut-polyline-two-arcs";
 
 export function setupDemo(view: any) {
   const toolbar = document.getElementById("toolbar");
+  if (!toolbar) { console.warn("toolbar 不存在"); return; }
+  // 每个 feature 往 toolbar 追加自己的功能按钮（接线顺序 = 按钮顺序 = E2E 自省顺序）
   setupWorlddrawPreviewUserdraw(toolbar);
   setupRafChunkedDraw(toolbar);
   setupTempEntityPreview(toolbar);
-  if (!toolbar) { console.warn("toolbar 不存在"); return; }
-  // 每个 feature 往 toolbar 追加自己的功能按钮
   setupDimChain(toolbar);
   setupCommandQueue(toolbar);
+  setupDonutPolylineTwoArcs(toolbar);
 
   // —— E2E 自省：暴露已接线功能清单，供端到端测试断言 ——
   // 每个 setup 恰好追加一个按钮，按接线顺序打 data-feature（feature 文件名 = 稳定标识）。
-  const features = ["worlddraw-preview-userdraw", "raf-chunked-draw", "temp-entity-preview", "dim-chain", "command-queue"];
+  const features = ["worlddraw-preview-userdraw","raf-chunked-draw","temp-entity-preview","dim-chain","command-queue","donut-polyline-two-arcs"];
   (window as any).__MXCADE2E__ = { features };
   Array.from(toolbar.querySelectorAll("button")).forEach((b, i) => {
     if (features[i]) (b as HTMLElement).dataset.feature = features[i];

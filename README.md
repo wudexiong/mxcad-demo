@@ -111,3 +111,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `worlddraw-preview-userdraw`
 
 见 `src/features/worlddraw-preview-userdraw.ts`。
+
+### DONUT 圆环：闭合多段线两段半圆弧（bulge=1），不是两个圆
+
+> 知识点 `donut-polyline-two-arcs`
+
+见 `src/features/donut-polyline-two-arcs.ts`。
