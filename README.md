@@ -147,3 +147,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `stretch-grip-selection-direction`
 
 见 `src/features/stretch-grip-selection-direction.ts`。
+
+### 块编辑会话：无中间提交 API → 保存=endBlockEdit+重进 startBlockEdit（防闪动）；取消=undo 回滚到 undoMark
+
+> 知识点 `blockedit-session-no-commit`
+
+见 `src/features/blockedit-session-no-commit.ts`。
