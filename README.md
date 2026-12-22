@@ -423,3 +423,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `measuring-angle-intersect`
 
 见 `src/features/measuring-angle-intersect.ts`。
+
+### 创建块定义：getBlockTable().add(new McDbBlockTableRecord{name}) 建块记录 + origin 设基点 + 清空旧内容 + 克隆实体
+
+> 知识点 `block-record-create-define`
+
+见 `src/features/block-record-create-define.ts`。
