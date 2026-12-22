@@ -231,3 +231,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `curve-sampling-getSamplePoints`
 
 见 `src/features/curve-sampling-getSamplePoints.ts`。
+
+### 块属性编辑：getAllAttribute 读 → McDbAttribute 改 → assertObjectModification 提交
+
+> 知识点 `block-attribute-edit`
+
+见 `src/features/block-attribute-edit.ts`。
