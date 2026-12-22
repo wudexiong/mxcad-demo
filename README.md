@@ -255,3 +255,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `measuring-distance-math`
 
 见 `src/features/measuring-distance-math.ts`。
+
+### 视图背景色：getViewColor 读 + setViewBackgroundColor(r,g,b) 设 + callEvent 广播
+
+> 知识点 `view-background-color`
+
+见 `src/features/view-background-color.ts`。
