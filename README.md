@@ -477,3 +477,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `text-style-table-access`
 
 见 `src/features/text-style-table-access.ts`。
+
+### 多行文字富文本：McDbMText.contents 控制码 + getTextString（\\P 换行/\\f 字体/\\H 高/\\C 色）
+
+> 知识点 `mtext-rich-text-contents`
+
+见 `src/features/mtext-rich-text-contents.ts`。
