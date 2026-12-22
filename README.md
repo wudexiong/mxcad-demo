@@ -213,3 +213,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `radial-dimension-compute`
 
 见 `src/features/radial-dimension-compute.ts`。
+
+### 直径标注：new McDbDiametricDimension + compute(实体, 拾取点) + drawEntity 落图
+
+> 知识点 `diametric-dimension-compute`
+
+见 `src/features/diametric-dimension-compute.ts`。
