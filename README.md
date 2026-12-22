@@ -333,3 +333,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `angle-prompt-mxcaduiprangle`
 
 见 `src/features/angle-prompt-mxcaduiprangle.ts`。
+
+### 交叉窗口选择：MxCADSelectionSet.crossingSelect(x1,y1,x2,y2,过滤?) → 选中个数（与窗口相交即选中）
+
+> 知识点 `crossingselect-window-select`
+
+见 `src/features/crossingselect-window-select.ts`。
