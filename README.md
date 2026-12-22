@@ -435,3 +435,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `entity-transform-family`
 
 见 `src/features/entity-transform-family.ts`。
+
+### 几何向量运算：McGePoint3d addvec/sub/distanceTo + McGeVector3d rotateBy/normalize/perpVector
+
+> 知识点 `geom-vector-math`
+
+见 `src/features/geom-vector-math.ts`。
