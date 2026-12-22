@@ -195,3 +195,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `pat-pattern-parse`
 
 见 `src/features/pat-pattern-parse.ts`。
+
+### 对齐标注：mxcad.drawDimAligned（一键落标注）+ id.getMcDbDimension() 取实体 + dimensionText/textPosition 覆盖 + 标注样式
+
+> 知识点 `aligned-dimension-drawdim`
+
+见 `src/features/aligned-dimension-drawdim.ts`。
