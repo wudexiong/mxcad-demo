@@ -369,3 +369,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `text-entity-boundingbox`
 
 见 `src/features/text-entity-boundingbox.ts`。
+
+### 多段线顶点编辑：setPointAt 移动 + setBulgeAt 凸度 + addVertexAt 插入 + removeVertexAt 删除
+
+> 知识点 `polyline-vertex-edit`
+
+见 `src/features/polyline-vertex-edit.ts`。
