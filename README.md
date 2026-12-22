@@ -237,3 +237,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `block-attribute-edit`
 
 见 `src/features/block-attribute-edit.ts`。
+
+### 水印：DOM 覆盖层叠在 mxdraw 画布上（非 CAD 实体）+ ResizeObserver 自适应重排
+
+> 知识点 `watermark-dom-overlay`
+
+见 `src/features/watermark-dom-overlay.ts`。
