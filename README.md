@@ -249,3 +249,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `zoom-window-keyword`
 
 见 `src/features/zoom-window-keyword.ts`。
+
+### 距离测量：distanceTo 两点距 + atan2/asin 角度换算 + addVertexAt(bulge) 多段线总长
+
+> 知识点 `measuring-distance-math`
+
+见 `src/features/measuring-distance-math.ts`。
