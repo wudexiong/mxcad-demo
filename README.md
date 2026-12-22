@@ -285,3 +285,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `arc-bulge-tangent-constraint`
 
 见 `src/features/arc-bulge-tangent-constraint.ts`。
+
+### 文件保存：mxcad.saveFile 序列化绘制数据库 → 文件数据回调（data.buffer），isDownland=false 不触发下载
+
+> 知识点 `savefile-database-serialize`
+
+见 `src/features/savefile-database-serialize.ts`。
