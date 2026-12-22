@@ -279,3 +279,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `measuring-radius-diameter`
 
 见 `src/features/measuring-radius-diameter.ts`。
+
+### 圆弧鼓度求解：切线约束 + 中垂线 ∩ 切法线 = 圆心 + angleTo1 选弧侧 + calcBulge
+
+> 知识点 `arc-bulge-tangent-constraint`
+
+见 `src/features/arc-bulge-tangent-constraint.ts`。
