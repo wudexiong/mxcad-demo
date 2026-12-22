@@ -339,3 +339,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `crossingselect-window-select`
 
 见 `src/features/crossingselect-window-select.ts`。
+
+### 整数输入：MxCADUiPrInt + go() 返回整数（number|null）+ value() 读值（阵列行/列数等数量参数）
+
+> 知识点 `int-prompt-mxcaduiprint`
+
+见 `src/features/int-prompt-mxcaduiprint.ts`。
