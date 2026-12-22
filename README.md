@@ -327,3 +327,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `dist-prompt-mxcaduiprdist`
 
 见 `src/features/dist-prompt-mxcaduiprdist.ts`。
+
+### 角度输入：MxCADUiPrAngle + go() 返回角度（度）+ value() 读值，用前 * Math.PI/180 转弧度
+
+> 知识点 `angle-prompt-mxcaduiprangle`
+
+见 `src/features/angle-prompt-mxcaduiprangle.ts`。
