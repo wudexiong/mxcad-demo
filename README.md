@@ -381,3 +381,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `entity-clone-deepcopy`
 
 见 `src/features/entity-clone-deepcopy.ts`。
+
+### 填充边界循环提取：numLoops + getLoopAt(i) 取 vertices/bulges + appendLoop 建填充
+
+> 知识点 `hatch-loop-extract`
+
+见 `src/features/hatch-loop-extract.ts`。
