@@ -273,3 +273,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `pencil-freehand-polyline`
 
 见 `src/features/pencil-freehand-polyline.ts`。
+
+### 半径测量：AddMcDbEntityTypes 过滤 + instanceof 圆/弧 → radius + getClosestPointTo 最近点
+
+> 知识点 `measuring-radius-diameter`
+
+见 `src/features/measuring-radius-diameter.ts`。
