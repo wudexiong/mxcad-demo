@@ -243,3 +243,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `watermark-dom-overlay`
 
 见 `src/features/watermark-dom-overlay.ts`。
+
+### 视图缩放：zoomW 窗口 + 关键字 A/E/P/O 路由 + 上一个视图栈 + 对象包围盒
+
+> 知识点 `zoom-window-keyword`
+
+见 `src/features/zoom-window-keyword.ts`。
