@@ -183,3 +183,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `drafting-settings-sysvar-units`
 
 见 `src/features/drafting-settings-sysvar-units.ts`。
+
+### 图案填充：builderHatchFromPoint（闭合区域内一点）+ addPatternDefinition + drawPatternDefinition + drawHatch
+
+> 知识点 `pattern-fill-builderhatch-point`
+
+见 `src/features/pattern-fill-builderhatch-point.ts`。
