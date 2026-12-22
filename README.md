@@ -357,3 +357,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `curve-arclength-parameterize`
 
 见 `src/features/curve-arclength-parameterize.ts`。
+
+### 选中实体包围盒：userSelect 多选 + getMcDbEntitysBoundingBox 算 min/max + zoomW 缩放至边界
+
+> 知识点 `zoom-entity-boundingbox`
+
+见 `src/features/zoom-entity-boundingbox.ts`。
