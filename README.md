@@ -315,3 +315,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `findentatpoint-pick-entity`
 
 见 `src/features/findentatpoint-pick-entity.ts`。
+
+### 炸开实体：McDbEntity.explode() → MxCADResbuf（GetCount + AtObject 遍历子实体）+ erase 原实体
+
+> 知识点 `explode-entity-decompose`
+
+见 `src/features/explode-entity-decompose.ts`。
