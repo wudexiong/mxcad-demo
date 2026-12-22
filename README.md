@@ -411,3 +411,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `calcbulge-three-point`
 
 见 `src/features/calcbulge-three-point.ts`。
+
+### 读取当前选择集：MxCADUtility.getCurrentSelect() → McObjectId[]（isFilterOffLayers 过滤 + isValid 校验）
+
+> 知识点 `current-select-get`
+
+见 `src/features/current-select-get.ts`。
