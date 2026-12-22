@@ -219,3 +219,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `diametric-dimension-compute`
 
 见 `src/features/diametric-dimension-compute.ts`。
+
+### 角度标注：drawDimAngular(顶点, 两端点, 文本点) + IntersectWith 求交点
+
+> 知识点 `angular-dimension-drawdimangular`
+
+见 `src/features/angular-dimension-drawdimangular.ts`。
