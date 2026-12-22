@@ -129,3 +129,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `layer-table-sync-status`
 
 见 `src/features/layer-table-sync-status.ts`。
+
+### 面积测量与填充：getArea() 对有效区域返回 0 → 手算回退（πr²/椭圆 πab/Ramanujan）+ drawPathToHatch
+
+> 知识点 `measure-area-hatch-getarea-zero`
+
+见 `src/features/measure-area-hatch-getarea-zero.ts`。
