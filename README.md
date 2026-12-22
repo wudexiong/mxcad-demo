@@ -471,3 +471,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `blockref-scale-transform`
 
 见 `src/features/blockref-scale-transform.ts`。
+
+### 文字样式表：McDbTextStyleTable get/add + setFont 字体 + textStyleId 挂接
+
+> 知识点 `text-style-table-access`
+
+见 `src/features/text-style-table-access.ts`。
