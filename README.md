@@ -453,3 +453,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `layer-linetype-table-access`
 
 见 `src/features/layer-linetype-table-access.ts`。
+
+### 矩阵运算：McGeMatrix3d setToTranslation/setToRotation/setToScaling + postMultBy + invert
+
+> 知识点 `matrix-transform-ops`
+
+见 `src/features/matrix-transform-ops.ts`。
