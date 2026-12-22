@@ -351,3 +351,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `entity-prompt-mxcaduiprentity`
 
 见 `src/features/entity-prompt-mxcaduiprentity.ts`。
+
+### 曲线弧长参数：getLength + getDistAtPoint(弧长) + getPointAtDist(弧长处点) 沿曲线取点
+
+> 知识点 `curve-arclength-parameterize`
+
+见 `src/features/curve-arclength-parameterize.ts`。
