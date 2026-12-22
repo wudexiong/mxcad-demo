@@ -225,3 +225,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `angular-dimension-drawdimangular`
 
 见 `src/features/angular-dimension-drawdimangular.ts`。
+
+### 曲线离散：getSamplePoints(间距) 采样 → McDbPolyline.addVertexAt 构建折线
+
+> 知识点 `curve-sampling-getSamplePoints`
+
+见 `src/features/curve-sampling-getSamplePoints.ts`。
