@@ -399,3 +399,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `current-select-highlight`
 
 见 `src/features/current-select-highlight.ts`。
+
+### 图片加载与放置：loadImage 异步载图 + addImageDefine 注册定义 + McDbRasterImage 放置
+
+> 知识点 `load-image-place-raster`
+
+见 `src/features/load-image-place-raster.ts`。
