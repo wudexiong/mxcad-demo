@@ -375,3 +375,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `polyline-vertex-edit`
 
 见 `src/features/polyline-vertex-edit.ts`。
+
+### 实体克隆：ent.clone() 深拷贝（as McDbXxx 转型）+ 跨块记录复制 appendAcDbEntity
+
+> 知识点 `entity-clone-deepcopy`
+
+见 `src/features/entity-clone-deepcopy.ts`。
