@@ -153,3 +153,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `blockedit-session-no-commit`
 
 见 `src/features/blockedit-session-no-commit.ts`。
+
+### MLINE 多线：McDbMLine 实体（对正 0上/1中/2下/-1无 + 比例>0 + 顶点/闭合）+ setUserDraw 动态预览画临时副本
+
+> 知识点 `mline-draw-preview`
+
+见 `src/features/mline-draw-preview.ts`。
