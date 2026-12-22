@@ -363,3 +363,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `zoom-entity-boundingbox`
 
 见 `src/features/zoom-entity-boundingbox.ts`。
+
+### 文字实体包围盒：getTextEntityBox(mText, false) 测量文字宽高（先设 textString）
+
+> 知识点 `text-entity-boundingbox`
+
+见 `src/features/text-entity-boundingbox.ts`。
