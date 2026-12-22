@@ -171,3 +171,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `lengthen-line-arc-extend`
 
 见 `src/features/lengthen-line-arc-extend.ts`。
+
+### TEXT 单行 / MTEXT 多行实体构造：McDbMText 用 location（不是 position）+ contents 格式码 + 对齐/附着点枚举
+
+> 知识点 `text-mtext-entity-construct`
+
+见 `src/features/text-mtext-entity-construct.ts`。
