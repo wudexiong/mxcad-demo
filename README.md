@@ -189,3 +189,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `pattern-fill-builderhatch-point`
 
 见 `src/features/pattern-fill-builderhatch-point.ts`。
+
+### .pat 图案文件解析：*ID,名称 起点 + 线定义行 → ((线1) (线2)…) 供 addPatternDefinition（GBK 编码坑）
+
+> 知识点 `pat-pattern-parse`
+
+见 `src/features/pat-pattern-parse.ts`。
