@@ -321,3 +321,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `explode-entity-decompose`
 
 见 `src/features/explode-entity-decompose.ts`。
+
+### 距离输入：MxCADUiPrDist + setBasePt/setUseBasePt（基点动态跟随）+ go() 返回距离 + value() 读值
+
+> 知识点 `dist-prompt-mxcaduiprdist`
+
+见 `src/features/dist-prompt-mxcaduiprdist.ts`。
