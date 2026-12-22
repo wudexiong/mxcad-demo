@@ -1,2 +1,6 @@
 node_modules/
 dist/
+# E2E 产物
+test-results/
+playwright-report/
+.scratch/

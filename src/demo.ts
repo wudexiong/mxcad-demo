@@ -16,4 +16,12 @@ export function setupDemo(view: any) {
   // 每个 feature 往 toolbar 追加自己的功能按钮
   setupDimChain(toolbar);
   setupCommandQueue(toolbar);
+
+  // —— E2E 自省：暴露已接线功能清单，供端到端测试断言 ——
+  // 每个 setup 恰好追加一个按钮，按接线顺序打 data-feature（feature 文件名 = 稳定标识）。
+  const features = ["worlddraw-preview-userdraw", "raf-chunked-draw", "temp-entity-preview", "dim-chain", "command-queue"];
+  (window as any).__MXCADE2E__ = { features };
+  Array.from(toolbar.querySelectorAll("button")).forEach((b, i) => {
+    if (features[i]) (b as HTMLElement).dataset.feature = features[i];
+  });
 }
