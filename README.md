@@ -207,3 +207,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `rotated-dimension-drawrotated`
 
 见 `src/features/rotated-dimension-drawrotated.ts`。
+
+### 径向标注：new McDbRadialDimension() + dim.compute(实体, 拾取点) 计算 + drawEntity 落图（非 drawDimRadial）+ center/chordPoint/leaderLength 手工参数
+
+> 知识点 `radial-dimension-compute`
+
+见 `src/features/radial-dimension-compute.ts`。
