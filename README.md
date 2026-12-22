@@ -405,3 +405,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `load-image-place-raster`
 
 见 `src/features/load-image-place-raster.ts`。
+
+### 鼓度计算：MxCADUtility.calcBulge(起点,中点,终点) 过三点圆弧鼓度 {val,ret} + val>0 逆时针（改弧段后 setBulgeAt 重算）
+
+> 知识点 `calcbulge-three-point`
+
+见 `src/features/calcbulge-three-point.ts`。
