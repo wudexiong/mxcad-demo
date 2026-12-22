@@ -297,3 +297,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `keyword-prompt-mxcaduiprkeyword`
 
 见 `src/features/keyword-prompt-mxcaduiprkeyword.ts`。
+
+### 选择集：MxCADSelectionSet.allSelect() 全选 + forEach 批量遍历（getMcDbEntity + count/getIds），可传 Resbuf 过滤
+
+> 知识点 `selection-set-allselect-batch`
+
+见 `src/features/selection-set-allselect-batch.ts`。
