@@ -291,3 +291,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `savefile-database-serialize`
 
 见 `src/features/savefile-database-serialize.ts`。
+
+### 关键字提示器：MxCADUiPrKeyWord + setKeyWords([是(Y)/否(N)]) + go() 返回选中关键字（null=放弃）
+
+> 知识点 `keyword-prompt-mxcaduiprkeyword`
+
+见 `src/features/keyword-prompt-mxcaduiprkeyword.ts`。
