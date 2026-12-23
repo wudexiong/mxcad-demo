@@ -483,3 +483,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `mtext-rich-text-contents`
 
 见 `src/features/mtext-rich-text-contents.ts`。
+
+### 填充图案：McDbHatch setPattern/patternName + patternAngle/Scale/Double + addPatternDefinition
+
+> 知识点 `hatch-pattern-properties`
+
+见 `src/features/hatch-pattern-properties.ts`。
