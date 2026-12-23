@@ -489,3 +489,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `hatch-pattern-properties`
 
 见 `src/features/hatch-pattern-properties.ts`。
+
+### 标注样式表：McDbDimStyleTable getAllRecordId/get + getDimVarDouble(DIMTXT/DIMSCALE)
+
+> 知识点 `dimstyle-table-access`
+
+见 `src/features/dimstyle-table-access.ts`。
