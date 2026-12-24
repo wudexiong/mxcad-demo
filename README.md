@@ -495,3 +495,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `dimstyle-table-access`
 
 见 `src/features/dimstyle-table-access.ts`。
+
+### 实体颜色：trueColor/colorIndex + getColorValue + copyEntProps（随层/随块）
+
+> 知识点 `entity-color-copy`
+
+见 `src/features/entity-color-copy.ts`。
