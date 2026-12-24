@@ -513,3 +513,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `spline-fit-points`
 
 见 `src/features/spline-fit-points.ts`。
+
+### 多实体包围盒：MxCADUtility.getMcDbEntitysBoundingBox(ids) → {minPt, maxPt} 缩放到对象
+
+> 知识点 `multientity-boundingbox`
+
+见 `src/features/multientity-boundingbox.ts`。
