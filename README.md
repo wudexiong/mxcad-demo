@@ -507,3 +507,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `arc-ellipse-params`
 
 见 `src/features/arc-ellipse-params.ts`。
+
+### 样条曲线：McDbSpline setFitPoints(degree/tolerance/tangents) + McGePoint3dArray
+
+> 知识点 `spline-fit-points`
+
+见 `src/features/spline-fit-points.ts`。
