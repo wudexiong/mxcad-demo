@@ -501,3 +501,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `entity-color-copy`
 
 见 `src/features/entity-color-copy.ts`。
+
+### 圆弧/椭圆参数：McDbArc center/radius/startAngle/endAngle + McDbEllipse majorAxis/radiusRatio
+
+> 知识点 `arc-ellipse-params`
+
+见 `src/features/arc-ellipse-params.ts`。
