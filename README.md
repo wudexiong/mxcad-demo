@@ -669,3 +669,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `db-current-color`
 
 见 `src/features/db-current-color.ts`。
+
+### 线宽：McDb.LineWeight 枚举反射 + entity.lineweight 读写（kLnWt050=50/kLnWtByLayer=-1）
+
+> 知识点 `lineweight-enum-entity`
+
+见 `src/features/lineweight-enum-entity.ts`。
