@@ -615,3 +615,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `mline-entity-vertex`
 
 见 `src/features/mline-entity-vertex.ts`。
+
+### 三点建弧：McDbArc.computeArc(x1,y1,x2,y2,x3,y3) + getGripPoints() 取弧中点（自动凸度）
+
+> 知识点 `arc-compute-three-point`
+
+见 `src/features/arc-compute-three-point.ts`。
