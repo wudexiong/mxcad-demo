@@ -699,3 +699,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `mxcad-events-subscribe-onoff`
 
 见 `src/features/mxcad-events-subscribe-onoff.ts`。
+
+### 点到线段距离与垂足：crossProduct 求高 + dotProduct 投影 + 分段判断
+
+> 知识点 `geom-point-line-distance-foot`
+
+见 `src/features/geom-point-line-distance-foot.ts`。
