@@ -723,3 +723,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `mtext-mxcadmtext-convert-roundtrip`
 
 见 `src/features/mtext-mxcadmtext-convert-roundtrip.ts`。
+
+### MxCADUiPrPoint 拾取控制：setDisableOsnap/setDisableOrthoTrace/setCursorType
+
+> 知识点 `point-pick-controls-osnap-cursor`
+
+见 `src/features/point-pick-controls-osnap-cursor.ts`。
