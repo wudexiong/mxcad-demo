@@ -519,3 +519,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `multientity-boundingbox`
 
 见 `src/features/multientity-boundingbox.ts`。
+
+### 文字包围盒：MxCADUtility.getTextEntityBox(mText) → {minPt, maxPt} 取宽高
+
+> 知识点 `text-box-utility`
+
+见 `src/features/text-box-utility.ts`。
