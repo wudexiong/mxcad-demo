@@ -747,3 +747,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `dimstyle-drawdimstyle-byname`
 
 见 `src/features/dimstyle-drawdimstyle-byname.ts`。
+
+### 撤销/重做：undo()/redo()/undoMark()/isUndo()/isRedo() + setAttribute({EnableUndo}) 清栈坑
+
+> 知识点 `undo-redo-undomark-rollback`
+
+见 `src/features/undo-redo-undomark-rollback.ts`。
