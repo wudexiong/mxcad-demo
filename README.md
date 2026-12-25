@@ -531,3 +531,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `corner-pick-getcorner`
 
 见 `src/features/corner-pick-getcorner.ts`。
+
+### 文字对齐：McDbText alignmentPoint + horizontalMode/verticalMode（TextHorzMode/TextVertMode）
+
+> 知识点 `text-alignment`
+
+见 `src/features/text-alignment.ts`。
