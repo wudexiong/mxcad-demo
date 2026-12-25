@@ -603,3 +603,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `currentspace-boundingbox-extent`
 
 见 `src/features/currentspace-boundingbox-extent.ts`。
+
+### 求交模式：IntersectWith(entity, McDb.Intersect) 返回 McGePoint3dArray（不延伸 vs 延伸）
+
+> 知识点 `intersect-mode-enum`
+
+见 `src/features/intersect-mode-enum.ts`。
