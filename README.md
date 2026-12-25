@@ -717,3 +717,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `db-current-linetype-lineweight`
 
 见 `src/features/db-current-linetype-lineweight.ts`。
+
+### MxCADMText 双向转换：fromMText(McDbMText→) / toMText(→回写，可拆分多实体)
+
+> 知识点 `mtext-mxcadmtext-convert-roundtrip`
+
+见 `src/features/mtext-mxcadmtext-convert-roundtrip.ts`。
