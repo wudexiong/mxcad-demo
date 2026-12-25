@@ -693,3 +693,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `layout-space-switch-allname`
 
 见 `src/features/layout-space-switch-allname.ts`。
+
+### mxcad 事件订阅：on(\"selectChange\"/\"databaseModify\"/\"objectModified\") + off + callEvent
+
+> 知识点 `mxcad-events-subscribe-onoff`
+
+见 `src/features/mxcad-events-subscribe-onoff.ts`。
