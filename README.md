@@ -711,3 +711,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `mtext-mxcadmtext-richdata`
 
 见 `src/features/mtext-mxcadmtext-richdata.ts`。
+
+### 当前线型/线宽：setCurrentlyLineTypeName/setCurrentlyLineWeight + setCurrentlyLineTypeScale 读写
+
+> 知识点 `db-current-linetype-lineweight`
+
+见 `src/features/db-current-linetype-lineweight.ts`。
