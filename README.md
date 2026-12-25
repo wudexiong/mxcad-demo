@@ -651,3 +651,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `bulge-to-arc-center`
 
 见 `src/features/bulge-to-arc-center.ts`。
+
+### 标注变量分类读写：getDimVarInt/getDimVarString/getDimVarObjectId（DIMDEC/DIMPOST/DIMTXSTY）
+
+> 知识点 `dimvar-int-string-id`
+
+见 `src/features/dimvar-int-string-id.ts`。
