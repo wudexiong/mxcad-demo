@@ -621,3 +621,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `arc-compute-three-point`
 
 见 `src/features/arc-compute-three-point.ts`。
+
+### 块属性定义：McDbAttributeDefinition tag/prompt + isConstant/isVerifiable/isPreset/isInvisible
+
+> 知识点 `attdef-creation-modes`
+
+见 `src/features/attdef-creation-modes.ts`。
