@@ -765,3 +765,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `mxfun-commandline-listen-input`
 
 见 `src/features/mxfun-commandline-listen-input.ts`。
+
+### UI 数据：MxFun.getUIData() 读 MxVueInterface + listenForCoordTip 光标坐标 + mountUpdateCursorFun
+
+> 知识点 `mxfun-uidata-getuidata-coordtip`
+
+见 `src/features/mxfun-uidata-getuidata-coordtip.ts`。
