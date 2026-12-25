@@ -597,3 +597,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `text-glyph-width-oblique`
 
 见 `src/features/text-glyph-width-oblique.ts`。
+
+### 模型空间范围：currentSpace.getBoundingBox()（{minPt,maxPt} 全图外包）+ invalidBoundingBoxBuffer 刷新
+
+> 知识点 `currentspace-boundingbox-extent`
+
+见 `src/features/currentspace-boundingbox-extent.ts`。
