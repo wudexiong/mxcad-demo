@@ -657,3 +657,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `dimvar-int-string-id`
 
 见 `src/features/dimvar-int-string-id.ts`。
+
+### 自定义实体 worldDraw：MxDbLine 子类覆写 worldDraw + drawCustomEntity 像素宽预览
+
+> 知识点 `custom-worlddraw-highlight`
+
+见 `src/features/custom-worlddraw-highlight.ts`。
