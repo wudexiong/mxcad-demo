@@ -633,3 +633,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `database-wblock-clipboard`
 
 见 `src/features/database-wblock-clipboard.ts`。
+
+### 交互选实体：MxCADUtility.userSelect(提示, MxCADResbuf 类型过滤) → McObjectId[]
+
+> 知识点 `userselect-pick-filter`
+
+见 `src/features/userselect-pick-filter.ts`。
