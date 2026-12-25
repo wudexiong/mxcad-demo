@@ -735,3 +735,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `tempdraw-mcobjecttempdraw-graphics`
 
 见 `src/features/tempdraw-mcobjecttempdraw-graphics.ts`。
+
+### 临时禁用智能选择：new MxCADTempForbiddenIntelliSelect(true) + restoreSettings() 编辑守卫
+
+> 知识点 `intelliselect-forbid-guard`
+
+见 `src/features/intelliselect-forbid-guard.ts`。
