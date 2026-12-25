@@ -609,3 +609,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `intersect-mode-enum`
 
 见 `src/features/intersect-mode-enum.ts`。
+
+### 多线实体：McDbMLine setStyleName + setJustification/setScale + addVertex/getVertexCount 顶点管理
+
+> 知识点 `mline-entity-vertex`
+
+见 `src/features/mline-entity-vertex.ts`。
