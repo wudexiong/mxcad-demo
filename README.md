@@ -627,3 +627,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `attdef-creation-modes`
 
 见 `src/features/attdef-creation-modes.ts`。
+
+### 数据库写块：McDbDatabase.wblock(目标库, 实体id) + insert(库) + saveAs/readFile 跨库复制
+
+> 知识点 `database-wblock-clipboard`
+
+见 `src/features/database-wblock-clipboard.ts`。
