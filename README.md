@@ -543,3 +543,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `raster-image-clip-boundary`
 
 见 `src/features/raster-image-clip-boundary.ts`。
+
+### 选择集类型过滤：crossingSelect(角点, MxCADResbuf([DxfCode.kEntityType, 类型串])) + count()
+
+> 知识点 `selection-set-type-filter`
+
+见 `src/features/selection-set-type-filter.ts`。
