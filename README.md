@@ -567,3 +567,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `ellipse-area-perimeter`
 
 见 `src/features/ellipse-area-perimeter.ts`。
+
+### 图案定义枚举：numPatternDefinitions + getPatternDefinitionAt(i)（angle/基点/偏移/划线）
+
+> 知识点 `hatch-pattern-definition-enum`
+
+见 `src/features/hatch-pattern-definition-enum.ts`。
