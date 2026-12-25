@@ -705,3 +705,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `geom-point-line-distance-foot`
 
 见 `src/features/geom-point-line-distance-foot.ts`。
+
+### MxCADMText 富文本：data 段落/run + position/maxWidth/textBaseHeight/isWordWrap + drawEntity
+
+> 知识点 `mtext-mxcadmtext-richdata`
+
+见 `src/features/mtext-mxcadmtext-richdata.ts`。
