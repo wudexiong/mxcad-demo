@@ -591,3 +591,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `wipeout-entity-mask`
 
 见 `src/features/wipeout-entity-mask.ts`。
+
+### 文字字形属性：McDbText widthFactor（宽度因子）+ oblique（倾斜角）读/写（弧度制）
+
+> 知识点 `text-glyph-width-oblique`
+
+见 `src/features/text-glyph-width-oblique.ts`。
