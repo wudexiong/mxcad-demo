@@ -573,3 +573,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `hatch-pattern-definition-enum`
 
 见 `src/features/hatch-pattern-definition-enum.ts`。
+
+### 曲线参数化：getParamAtPoint(pt) → getDistAtParam(param)（点→参数→弧长）+ getPointAtParam
+
+> 知识点 `curve-param-roundtrip`
+
+见 `src/features/curve-param-roundtrip.ts`。
