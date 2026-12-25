@@ -537,3 +537,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `text-alignment`
 
 见 `src/features/text-alignment.ts`。
+
+### 光栅图像裁剪：McDbRasterImage setClipBoundary(kPoly/点数组) + setClip(true) + clipBoundary() 回读
+
+> 知识点 `raster-image-clip-boundary`
+
+见 `src/features/raster-image-clip-boundary.ts`。
