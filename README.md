@@ -729,3 +729,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `point-pick-controls-osnap-cursor`
 
 见 `src/features/point-pick-controls-osnap-cursor.ts`。
+
+### McObjectTempDraw 临时绘制：getTempDraw + addTriangles/addLines/worldDrawMcDbEntitys + clear
+
+> 知识点 `tempdraw-mcobjecttempdraw-graphics`
+
+见 `src/features/tempdraw-mcobjecttempdraw-graphics.ts`。
