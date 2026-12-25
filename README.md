@@ -681,3 +681,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `dimstyle-current-clone-crud`
 
 见 `src/features/dimstyle-current-clone-crud.ts`。
+
+### 自定义实体：McDbCustomEntity 继承 + rxInit 注册 + dwgIn/OutFields 序列化 + worldDraw
+
+> 知识点 `customentity-mcdbcustom-dwgfiler`
+
+见 `src/features/customentity-mcdbcustom-dwgfiler.ts`。
