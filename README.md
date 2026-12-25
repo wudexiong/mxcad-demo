@@ -687,3 +687,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `customentity-mcdbcustom-dwgfiler`
 
 见 `src/features/customentity-mcdbcustom-dwgfiler.ts`。
+
+### 布局切换：getAllLayoutName 列出布局 + setCurrentLayout 切换 + getCurrentLayout 读当前
+
+> 知识点 `layout-space-switch-allname`
+
+见 `src/features/layout-space-switch-allname.ts`。
