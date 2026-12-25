@@ -549,3 +549,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `selection-set-type-filter`
 
 见 `src/features/selection-set-type-filter.ts`。
+
+### 多段线顶点线宽：getWidthsAt(i) → {val1, val2}（起点/端点宽度）+ setWidthsAt(i, w1, w2)
+
+> 知识点 `polyline-vertex-width`
+
+见 `src/features/polyline-vertex-width.ts`。
