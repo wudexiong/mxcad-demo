@@ -561,3 +561,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `entity-draw-order-top`
 
 见 `src/features/entity-draw-order-top.ts`。
+
+### 椭圆面积/周长：majorAxis/radiusRatio → a/b + area = πab + Ramanujan 周长近似
+
+> 知识点 `ellipse-area-perimeter`
+
+见 `src/features/ellipse-area-perimeter.ts`。
