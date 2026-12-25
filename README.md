@@ -585,3 +585,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `xrecord-json-persist`
 
 见 `src/features/xrecord-json-persist.ts`。
+
+### 遮挡实体：McDbWipeout setVertices(McGePoint3dArray) + getVertices() 读回 + drawEntity 遮挡
+
+> 知识点 `wipeout-entity-mask`
+
+见 `src/features/wipeout-entity-mask.ts`。
