@@ -675,3 +675,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `lineweight-enum-entity`
 
 见 `src/features/lineweight-enum-entity.ts`。
+
+### 标注样式管理：setCurrentlyDimStyleId 设当前 + clone 克隆建样式 + erase/rename
+
+> 知识点 `dimstyle-current-clone-crud`
+
+见 `src/features/dimstyle-current-clone-crud.ts`。
