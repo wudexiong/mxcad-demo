@@ -645,3 +645,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `rgb-to-aci-index`
 
 见 `src/features/rgb-to-aci-index.ts`。
+
+### 凸度→圆心：start/end/bulge 反算弧圆心（distanceTo + perpVector + normalize + mult）
+
+> 知识点 `bulge-to-arc-center`
+
+见 `src/features/bulge-to-arc-center.ts`。
