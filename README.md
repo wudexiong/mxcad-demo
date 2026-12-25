@@ -753,3 +753,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `undo-redo-undomark-rollback`
 
 见 `src/features/undo-redo-undomark-rollback.ts`。
+
+### Excel 表格实体：new McDbXlsxTable() + setFromArray/setMergeCells + position/styleName 绘制
+
+> 知识点 `xlstable-entity-setfromarray-position-draw`
+
+见 `src/features/xlstable-entity-setfromarray-position-draw.ts`。
