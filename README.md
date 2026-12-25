@@ -663,3 +663,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `custom-worlddraw-highlight`
 
 见 `src/features/custom-worlddraw-highlight.ts`。
+
+### 当前颜色：setCurrentlyColorIndex/setCurrentlyTrueColor + getCurrentlyColorIndex 读写
+
+> 知识点 `db-current-color`
+
+见 `src/features/db-current-color.ts`。
