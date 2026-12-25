@@ -759,3 +759,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `xlstable-entity-setfromarray-position-draw`
 
 见 `src/features/xlstable-entity-setfromarray-position-draw.ts`。
+
+### 命令行交互：MxFun.listenForCommandLineInput 监听 + setCommandLineInputData 写入 + isRunningCommand
+
+> 知识点 `mxfun-commandline-listen-input`
+
+见 `src/features/mxfun-commandline-listen-input.ts`。
