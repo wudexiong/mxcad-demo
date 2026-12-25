@@ -741,3 +741,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `intelliselect-forbid-guard`
 
 见 `src/features/intelliselect-forbid-guard.ts`。
+
+### 当前标注样式：mxcad.drawDimStyle 按名 get/set + addDimStyle(分组) 创建
+
+> 知识点 `dimstyle-drawdimstyle-byname`
+
+见 `src/features/dimstyle-drawdimstyle-byname.ts`。
