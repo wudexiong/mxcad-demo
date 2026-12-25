@@ -579,3 +579,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `curve-param-roundtrip`
 
 见 `src/features/curve-param-roundtrip.ts`。
+
+### 命名对象字典持久化：getNamedObjectsDictionary + McDbDictionary.addObject/getAt + Xrecord.setData
+
+> 知识点 `xrecord-json-persist`
+
+见 `src/features/xrecord-json-persist.ts`。
