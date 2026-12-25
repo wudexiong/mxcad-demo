@@ -639,3 +639,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `userselect-pick-filter`
 
 见 `src/features/userselect-pick-filter.ts`。
+
+### RGB→ACI：MxCpp.App.mcedRGB2Index(r,g,b,就近匹配) 转颜色索引 + 实体 colorIndex 设色
+
+> 知识点 `rgb-to-aci-index`
+
+见 `src/features/rgb-to-aci-index.ts`。
