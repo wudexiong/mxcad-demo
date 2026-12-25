@@ -555,3 +555,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `polyline-vertex-width`
 
 见 `src/features/polyline-vertex-width.ts`。
+
+### 显示顺序置顶：getMinMaxDrawOrder() 取 {minDrawOrder, maxDrawOrder} + drawOrder = maxDrawOrder + 1
+
+> 知识点 `entity-draw-order-top`
+
+见 `src/features/entity-draw-order-top.ts`。
