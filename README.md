@@ -525,3 +525,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `text-box-utility`
 
 见 `src/features/text-box-utility.ts`。
+
+### 角点拾取：MxCADUtility.getCorner(提示) → {pt1,pt2,pt3,pt4} 求偏移 dx/dy
+
+> 知识点 `corner-pick-getcorner`
+
+见 `src/features/corner-pick-getcorner.ts`。
