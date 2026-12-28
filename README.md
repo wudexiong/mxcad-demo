@@ -891,3 +891,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `addcontrols-event-canvas-mouse`
 
 见 `src/features/addcontrols-event-canvas-mouse.ts`。
+
+### 拾取点退出状态：MxCADUiPrPoint.getStatus() 返回 kCancel/kNone/kOk/kKeyWord
+
+> 知识点 `pointpick-getstatus-return`
+
+见 `src/features/pointpick-getstatus-return.ts`。
