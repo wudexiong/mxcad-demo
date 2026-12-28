@@ -909,3 +909,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `doclen-long-2-screen-px`
 
 见 `src/features/doclen-long-2-screen-px.ts`。
+
+### 协同编辑：mxcad.getCooperate() 协作实例 + getStatus() 状态 + onEvent() 监听
+
+> 知识点 `cooperate-getstatus-onevent`
+
+见 `src/features/cooperate-getstatus-onevent.ts`。
