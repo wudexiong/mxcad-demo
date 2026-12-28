@@ -849,3 +849,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `canvas-region-image-data`
 
 见 `src/features/canvas-region-image-data.ts`。
+
+### 视图尺寸转 CAD：getViewWidth()/getViewHeight() 像素 + viewCoordLong2Cad 换算 + 引导线到视图边缘
+
+> 知识点 `view-size-cad-unit`
+
+见 `src/features/view-size-cad-unit.ts`。
