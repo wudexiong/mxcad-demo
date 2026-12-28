@@ -885,3 +885,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `font-shx-truetype-list-default`
 
 见 `src/features/font-shx-truetype-list-default.ts`。
+
+### 画布鼠标事件：mxdraw.addControlsEvent(type, cb, isFront?) 注册 mousedown/mousemove/mouseup
+
+> 知识点 `addcontrols-event-canvas-mouse`
+
+见 `src/features/addcontrols-event-canvas-mouse.ts`。
