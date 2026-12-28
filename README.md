@@ -795,3 +795,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `mxcheckthebrowser-loadassembly`
 
 见 `src/features/mxcheckthebrowser-loadassembly.ts`。
+
+### 草稿设置开关系统变量（SNAPMODE/ORTHOMODE/GRIDMODE/LWDISPLAY）+ OSMODE 捕捉位标志组合 + showLineWeight
+
+> 知识点 `sketch-settings-toggle-osmode-bits`
+
+见 `src/features/sketch-settings-toggle-osmode-bits.ts`。
