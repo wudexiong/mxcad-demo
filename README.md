@@ -915,3 +915,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `cooperate-getstatus-onevent`
 
 见 `src/features/cooperate-getstatus-onevent.ts`。
+
+### 实体属性窗口：MxCpp.PropertiesWindow.getEntityProperties(id) 返回自定义属性数组
+
+> 知识点 `propertieswindow-getentityproperties`
+
+见 `src/features/propertieswindow-getentityproperties.ts`。
