@@ -897,3 +897,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `pointpick-getstatus-return`
 
 见 `src/features/pointpick-getstatus-return.ts`。
+
+### 更新画布尺寸：mxdraw.updateCanvasSize() 同步画布与容器 + getViewWidth 确认
+
+> 知识点 `updatecanvas-size-sync`
+
+见 `src/features/updatecanvas-size-sync.ts`。
