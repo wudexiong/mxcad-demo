@@ -837,3 +837,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `viewcoord-cadcoord-convert`
 
 见 `src/features/viewcoord-cadcoord-convert.ts`。
+
+### 移除 MxDb 显示对象：mxcad.mxdraw.eraseMxEntity(id) 返回 boolean + objectId() 取 id
+
+> 知识点 `mxdb-erase-remove-entity`
+
+见 `src/features/mxdb-erase-remove-entity.ts`。
