@@ -801,3 +801,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `sketch-settings-toggle-osmode-bits`
 
 见 `src/features/sketch-settings-toggle-osmode-bits.ts`。
+
+### MxDb 显示对象：MxDbRect 矩形框 + MxDbText 标签（pt1/pt2/text/color/height）+ addMxEntity/worldDraw
+
+> 知识点 `mxdb-display-rect-text`
+
+见 `src/features/mxdb-display-rect-text.ts`。
