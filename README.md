@@ -783,3 +783,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `openfile-openwebfile-fetch`
 
 见 `src/features/openfile-openwebfile-fetch.ts`。
+
+### CAD 光标：MxTools.createCursor(尺寸,拾取框,颜色) 生成 Rect/Cross/Normal/Pan 光标集 + MxFun.setIniset 同步拾取框
+
+> 知识点 `mxtools-createcursor-iniset`
+
+见 `src/features/mxtools-createcursor-iniset.ts`。
