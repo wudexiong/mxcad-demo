@@ -789,3 +789,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `mxtools-createcursor-iniset`
 
 见 `src/features/mxtools-createcursor-iniset.ts`。
+
+### 浏览器兼容检查：MxCheckTheBrowser() 返回 {ok,error,var} 门 + loadMxCADassembly 加载序列
+
+> 知识点 `mxcheckthebrowser-loadassembly`
+
+见 `src/features/mxcheckthebrowser-loadassembly.ts`。
