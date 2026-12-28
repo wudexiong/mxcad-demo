@@ -843,3 +843,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `mxdb-erase-remove-entity`
 
 见 `src/features/mxdb-erase-remove-entity.ts`。
+
+### 区域截图：createCanvasImageData(cb, {width, height, range_pt1, range_pt2}) 回调收 imageData
+
+> 知识点 `canvas-region-image-data`
+
+见 `src/features/canvas-region-image-data.ts`。
