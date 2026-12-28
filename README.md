@@ -819,3 +819,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `view3d-pointpick-transform`
 
 见 `src/features/view3d-pointpick-transform.ts`。
+
+### 布局重命名与删除：mxcad.layoutRename(old,new) + deleteLayout(name) 返回 boolean + isValidLayoutName
+
+> 知识点 `layout-rename-delete`
+
+见 `src/features/layout-rename-delete.ts`。
