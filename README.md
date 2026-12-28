@@ -777,3 +777,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `plot-print-mxcadprintparam-save`
 
 见 `src/features/plot-print-mxcadprintparam-save.ts`。
+
+### 打开 DWG/mxweb 文件：mxcad.openWebFile(url, retCall?) + FetchAttributes 枚举 + getCurrentOpenFileMd5
+
+> 知识点 `openfile-openwebfile-fetch`
+
+见 `src/features/openfile-openwebfile-fetch.ts`。
