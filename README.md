@@ -927,3 +927,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `propertieswindow-callback-register`
 
 见 `src/features/propertieswindow-callback-register.ts`。
+
+### AI 服务初始化：MxCpp.Ai.init(serverUrl) + addFunction 注册 AI 可调用功能
+
+> 知识点 `ai-init-server-url`
+
+见 `src/features/ai-init-server-url.ts`。
