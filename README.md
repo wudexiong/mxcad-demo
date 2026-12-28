@@ -831,3 +831,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `linetype-custom-addline-typeex`
 
 见 `src/features/linetype-custom-addline-typeex.ts`。
+
+### 视区与 CAD 坐标互转：mxcad.viewCoord2Cad(pt) + cadCoord2View(pt) 返回 McGePoint3d
+
+> 知识点 `viewcoord-cadcoord-convert`
+
+见 `src/features/viewcoord-cadcoord-convert.ts`。
