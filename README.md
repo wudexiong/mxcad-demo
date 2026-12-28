@@ -867,3 +867,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `pointpick-disable-all-trace`
 
 见 `src/features/pointpick-disable-all-trace.ts`。
+
+### 取自定义实体：McObjectId.getMcDbCustomEntity() 返回 McDbCustomEntity + MxCADUiPrEntity.setFilter 过滤
+
+> 知识点 `customentity-get-by-id`
+
+见 `src/features/customentity-get-by-id.ts`。
