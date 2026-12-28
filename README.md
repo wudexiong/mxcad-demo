@@ -855,3 +855,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `view-size-cad-unit`
 
 见 `src/features/view-size-cad-unit.ts`。
+
+### 临时标记绘制：getTempMarkDraw() 返回 MxTempMarkDraw + drawLine/drawCircleMark/clear
+
+> 知识点 `tempmarkdraw-mark-highlight`
+
+见 `src/features/tempmarkdraw-mark-highlight.ts`。
