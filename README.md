@@ -807,3 +807,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `mxdb-display-rect-text`
 
 见 `src/features/mxdb-display-rect-text.ts`。
+
+### 创建布局：mxcad.createLayout(name) 返回 McObjectId + LayoutN 最小未用编号 + getAllLayoutName 刷新
+
+> 知识点 `layout-create-layout-naming`
+
+见 `src/features/layout-create-layout-naming.ts`。
