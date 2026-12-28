@@ -771,3 +771,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `mxfun-uidata-getuidata-coordtip`
 
 见 `src/features/mxfun-uidata-getuidata-coordtip.ts`。
+
+### 打印/出图：MxCADPrintParam 打印参数 + getCurrentOpenFileMd5 + saveFileToUrl/saveFile + getViewAngle
+
+> 知识点 `plot-print-mxcadprintparam-save`
+
+见 `src/features/plot-print-mxcadprintparam-save.ts`。
