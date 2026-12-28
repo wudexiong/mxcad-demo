@@ -861,3 +861,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `tempmarkdraw-mark-highlight`
 
 见 `src/features/tempmarkdraw-mark-highlight.ts`。
+
+### 拾取点禁用所有追踪：MxCADUiPrPoint.disableAllTrace(isDisable?) + go() 拾取
+
+> 知识点 `pointpick-disable-all-trace`
+
+见 `src/features/pointpick-disable-all-trace.ts`。
