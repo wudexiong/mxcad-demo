@@ -921,3 +921,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `propertieswindow-getentityproperties`
 
 见 `src/features/propertieswindow-getentityproperties.ts`。
+
+### 属性窗口：注册 onEvent_getProperties/onEvent_setProperties 回调 + setEntitySupportCustom 开启支持
+
+> 知识点 `propertieswindow-callback-register`
+
+见 `src/features/propertieswindow-callback-register.ts`。
