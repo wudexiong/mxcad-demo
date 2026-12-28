@@ -813,3 +813,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `layout-create-layout-naming`
 
 见 `src/features/layout-create-layout-naming.ts`。
+
+### 3D 视图拾取点：MxCADUiPrPointTransform(getMxCADViewSpinMatrix()) + clearLastInputPoint + setUserDraw 预览
+
+> 知识点 `view3d-pointpick-transform`
+
+见 `src/features/view3d-pointpick-transform.ts`。
