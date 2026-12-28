@@ -825,3 +825,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `layout-rename-delete`
 
 见 `src/features/layout-rename-delete.ts`。
+
+### 自定义线型：addLinetypeEx(name, 图案串, 文字样式) 返回 McObjectId + isValid 判断
+
+> 知识点 `linetype-custom-addline-typeex`
+
+见 `src/features/linetype-custom-addline-typeex.ts`。
