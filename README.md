@@ -903,3 +903,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `updatecanvas-size-sync`
 
 见 `src/features/updatecanvas-size-sync.ts`。
+
+### 文档长度转屏幕像素：MxFun.docCoordLong2Screen(len) CAD 单位换算 px
+
+> 知识点 `doclen-long-2-screen-px`
+
+见 `src/features/doclen-long-2-screen-px.ts`。
