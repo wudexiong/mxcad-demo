@@ -879,3 +879,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `getrenderer-webgl-size-pixelratio`
 
 见 `src/features/getrenderer-webgl-size-pixelratio.ts`。
+
+### 字体管理：MxCpp.App.getShxFonts()/getShxBigFonts()/getTrueTypeFonts() + setDefaultShxFontFile
+
+> 知识点 `font-shx-truetype-list-default`
+
+见 `src/features/font-shx-truetype-list-default.ts`。
