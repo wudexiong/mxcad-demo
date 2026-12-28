@@ -873,3 +873,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `customentity-get-by-id`
 
 见 `src/features/customentity-get-by-id.ts`。
+
+### 视图渲染器：mxdraw.getRenderer() 返回 WebGLRenderer + getSize 尺寸 + getMxFunTHREE() 取 THREE
+
+> 知识点 `getrenderer-webgl-size-pixelratio`
+
+见 `src/features/getrenderer-webgl-size-pixelratio.ts`。
