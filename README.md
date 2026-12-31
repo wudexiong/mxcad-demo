@@ -951,3 +951,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `screencoordlong2doc-convert-width`
 
 见 `src/features/screencoordlong2doc-convert-width.ts`。
+
+### 命令注册：MxFun.addCommand(name,fn,flag?) 注册命令 + callCommand(name,param,retCall?) 调用
+
+> 知识点 `command-register-addcommand-callcommand`
+
+见 `src/features/command-register-addcommand-callcommand.ts`。
