@@ -933,3 +933,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `ai-init-server-url`
 
 见 `src/features/ai-init-server-url.ts`。
+
+### 坐标标注：mxcad.drawDimOrdinate(x,y,endX,endY,isUseXAxis) 沿 X/Y 轴绘制
+
+> 知识点 `ordinate-dimension-drawdimordinate`
+
+见 `src/features/ordinate-dimension-drawdimordinate.ts`。
