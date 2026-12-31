@@ -957,3 +957,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `command-register-addcommand-callcommand`
 
 见 `src/features/command-register-addcommand-callcommand.ts`。
+
+### INI 配置：MxCpp.App.IniSet({key:value}) 设置运行时选项（UseUtf8/BlockInstanceDraw）
+
+> 知识点 `app-iniset-runtime-options`
+
+见 `src/features/app-iniset-runtime-options.ts`。
