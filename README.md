@@ -963,3 +963,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `app-iniset-runtime-options`
 
 见 `src/features/app-iniset-runtime-options.ts`。
+
+### 版本信息：MxCpp.App.getVersionString() 版本串 + GetVersionDateString() 打包日期
+
+> 知识点 `app-getversionstring-builddate`
+
+见 `src/features/app-getversionstring-builddate.ts`。
