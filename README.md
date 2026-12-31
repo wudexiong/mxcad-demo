@@ -945,3 +945,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `path-build-drawpathtohatch`
 
 见 `src/features/path-build-drawpathtohatch.ts`。
+
+### 屏幕长转 CAD 单位：MxFun.screenCoordLong2Doc(px) 换算 + 多段线 constantWidth 恒定线宽
+
+> 知识点 `screencoordlong2doc-convert-width`
+
+见 `src/features/screencoordlong2doc-convert-width.ts`。
