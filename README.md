@@ -939,3 +939,9 @@ export const callCommand = MxFun.sendStringToExecute.bind(MxFun);
 > 知识点 `ordinate-dimension-drawdimordinate`
 
 见 `src/features/ordinate-dimension-drawdimordinate.ts`。
+
+### 路径填充：mxcad.pathMoveTo/pathLineToEx/pathLineTo 建路径 + drawPathToHatch 生成填充
+
+> 知识点 `path-build-drawpathtohatch`
+
+见 `src/features/path-build-drawpathtohatch.ts`。
